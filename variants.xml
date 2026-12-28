@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<variants>
+    <variant id="A">
+        <title>Стань веб-разработчиком за 3 месяца</title>
+        <subtitle>Интенсивный онлайн-курс с практикой на реальных проектах</subtitle>
+    </variant>
+    <variant id="B">
+        <title>Онлайн-курс для вашего профессионального развития</title>
+        <subtitle>Изучайте современные технологии в удобном темпе</subtitle>
+    </variant>
+</variants>

@@ -1,0 +1,47 @@
+:root {
+    --primary: #2f6fed;
+    --text: #1c1f26;
+    --bg: #ffffff;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--text); background: var(--bg); line-height: 1.5; }
+.container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+.site-header { display: flex; justify-content: center; padding: 16px 0; border-bottom: 1px solid var(--border); }
+.site-header .container { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-weight: bold; font-size: 1.2rem; }
+.site-header nav a { color: var(--primary); text-decoration: none; font-weight: bold; }
+
+.hero { text-align: center; padding: 60px 0; background: #f4f7ff; }
+.hero h1 { font-size: 2rem; margin-bottom: 10px; }
+.hero .subtitle { color: var(--muted); margin-bottom: 24px; }
+.btn { display: inline-block; background: var(--primary); color: #fff; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-weight: bold; }
+
+.benefits { padding: 40px 0; }
+.benefits ul { padding-left: 20px; }
+.benefits li { margin-bottom: 8px; }
+
+.lead-form { padding: 40px 0; background: #fafafa; }
+.lead-form form { display: flex; flex-direction: column; gap: 14px; max-width: 420px; }
+.lead-form label { display: flex; flex-direction: column; gap: 6px; font-size: 0.9rem; }
+.lead-form input { padding: 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 1rem; }
+.lead-form button { background: var(--primary); color: #fff; border: none; padding: 12px; border-radius: 6px; font-size: 1rem; cursor: pointer; }
+.form-errors { color: #c0392b; font-size: 0.9rem; }
+.success-message { color: #1a7f37; font-weight: bold; }
+
+.site-footer { text-align: center; padding: 20px 0; color: var(--muted); font-size: 0.85rem; }
+
+.admin-login, .admin-panel { max-width: 720px; margin: 40px auto; padding: 0 20px; }
+.admin-header { display: flex; justify-content: space-between; align-items: center; }
+.admin-table { width: 100%; border-collapse: collapse; margin: 16px 0 32px; }
+.admin-table th, .admin-table td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; font-size: 0.9rem; }
+.admin-table th { background: #f4f7ff; }
+
+.v-a { --primary: #2563eb; }
+.v-b { --primary: #dc2626; }
+.v-a .hero { background: #eaf1ff; }
+.v-b .hero { background: #ffecec; }
+.hero h1, .logo { color: var(--primary); }
+.hero-img { max-width: 100%; width: 360px; margin: 0 0 24px; }
